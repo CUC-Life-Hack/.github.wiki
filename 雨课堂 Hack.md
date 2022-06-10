@@ -15,6 +15,6 @@
 
 ## 安装方法
 
-[Userscript 发布路径](https://github.com/WangNianyi2001/CUC-Life-Hack/dist/main.user.js)
+[Userscript 发布路径](https://github.com/WangNianyi2001/CUC-Life-Hack/blob/master/RainClass/dist/main.user.js)
 
-请参阅[油猴使用说明](油猴使用说明.md)。
+请参阅[油猴使用说明](油猴使用说明)。

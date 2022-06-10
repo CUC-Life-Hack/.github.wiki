@@ -15,6 +15,6 @@
 
 ## 安装方法
 
-[Userscript 发布路径](./dist/main.user.js)
+[Userscript 发布路径](https://github.com/WangNianyi2001/CUC-Life-Hack/blob/master/TronClass/dist/main.user.js)
 
-请参阅[主说明文档](../README.md)中关于 userscript 的安装说明。
+请参阅[油猴使用说明](油猴使用说明)。
