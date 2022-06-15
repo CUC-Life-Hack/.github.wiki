@@ -62,11 +62,11 @@
 
 如果你的试卷命题教师要求在考试过程中抓取屏幕，那么你会看到这样的弹窗：
 
-[[img/rainclass-exam-hack/select-media-device.png]]
+[[img/rainclass-exam-hack/select-media-device.png|height=200px]]
 
 不要按官方指导里说的那样直接分享整个屏幕，切换至“标签页”选项卡，只分享考试标签页即可。
 
-[[img/rainclass-exam-hack/select-tab.png]]
+[[img/rainclass-exam-hack/select-tab.png|height=200px]]
 
 本脚本会劫持分享区域类型的检测，欺骗考试系统让它以为这是整个屏幕。
 因此在选择分享标签页后，系统不会再弹窗告警。
